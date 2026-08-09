@@ -1,5 +1,3 @@
-## OffsetOf
-
 ```
 offset% = OffsetOf ( TypeName\field )
 ```
