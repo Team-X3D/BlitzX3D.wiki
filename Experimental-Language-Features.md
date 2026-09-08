@@ -1,7 +1,5 @@
 # This page is temporary!
 
-## New Language Features
-
 ---
 ### Compound Assignment
 ```
